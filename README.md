@@ -26,4 +26,13 @@ G2 由移动底盘、带升降机构的躯干、头部和左右机械臂组成�
 
 ![Isaac Sim 中 G2 执行双臂关节控制时的姿态](g2-arm.png)
 
-参考 [Hello-robot 官方教程](https://datawhalechina.github.io/hello-robot/) 第 1、2、4、5 章。
+## 课程资料来源
+
+本文的原理与实验脚本来自 Datawhale Hello-robot 课程。两张截图和实测数值均来自本次 Isaac Sim 实验。
+
+- [课程仓库｜Datawhale Hello-robot](https://github.com/datawhalechina/hello-robot)
+- [第 1 章｜Isaac Sim 环境配置与安装](https://datawhalechina.github.io/hello-robot/chapter1/)
+- [第 2 章｜Isaac Sim 基本使用](https://datawhalechina.github.io/hello-robot/chapter2/)
+- [第 4 章｜移动底盘运动学与控制](https://datawhalechina.github.io/hello-robot/chapter4/)
+- [第 5 章｜机械臂运动学与关节控制](https://datawhalechina.github.io/hello-robot/chapter5/)
+- [GPUFree 云端镜像与实验命令｜课程部署指南](https://github.com/datawhalechina/hello-robot/blob/main/%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.md)
