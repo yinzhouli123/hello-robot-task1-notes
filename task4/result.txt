@@ -1,0 +1,5 @@
+[动作意图] Pick up the green block and place it into the empty box.
+[夹爪调试] 当前=[-0.785, -0.785] 即将执行50步 [左, 右]=
+[夹爪调试] 当前=[-0.785, -0.472] 即将执行50步 [左, 右]=
+[Task] green block 已通过物理抓取放入盒子（1/3）
+[完成] 第2次重规划后完成green单物块入盒
